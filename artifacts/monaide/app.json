@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "MonAide",
+    "slug": "monaide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "monaide",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0F1E"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "MonAide utilise la caméra pour détecter les obstacles sur votre chemin.",
+        "NSMicrophoneUsageDescription": "MonAide utilise le microphone pour la reconnaissance vocale.",
+        "NSLocationWhenInUseUsageDescription": "MonAide utilise votre position pour vous guider vocalement."
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://replit.com/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      "expo-location",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "MonAide utilise la caméra pour détecter les obstacles sur votre chemin.",
+          "microphonePermission": "MonAide utilise le microphone pour la reconnaissance vocale.",
+          "recordAudioAndroid": true
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

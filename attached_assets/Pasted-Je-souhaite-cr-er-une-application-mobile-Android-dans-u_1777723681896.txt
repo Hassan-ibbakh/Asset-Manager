@@ -1,0 +1,137 @@
+Je souhaite créer une application mobile Android (dans un premier temps) destinée aux personnes malvoyantes et non-voyantes.
+L’objectif est de permettre des déplacements autonomes et sécurisés en utilisant la voix, le GPS et la vision par ordinateur.
+
+L’application doit être moderne, fluide, simple d’utilisation et ne pas nécessiter l’écran tactile pour les actions principales.
+
+👉 Fonctionnalités obligatoires
+1. Activation vocale de l’application
+L’utilisateur peut lancer l’application en prononçant son nom (ex : « Ouvre MonAide »).
+
+Fonctionne même lorsque l’application est en arrière-plan ou que l’écran est éteint (service d’écoute permanent avec faible consommation).
+
+2. Navigation vocale intelligente
+L’utilisateur dit sa destination (ex : « Je veux aller à la gare »).
+
+Reconnaissance vocale en français → conversion en texte.
+
+Appel à une API cartographique (Google Maps ou OpenStreetMap) pour calculer l’itinéraire optimal.
+
+Guidage pas à pas entièrement vocal avec synthèse vocale (Text-to-Speech, TTS) :
+
+« Tournez à droite dans 10 mètres »
+
+« Continuez tout droit pendant 50 mètres »
+
+« Traversée piétonne dans 5 mètres »
+
+3. Gestion des lieux favoris (stockage local)
+L’utilisateur peut enregistrer des lieux sous des noms personnalisés (ex : « maison », « pharmacie », « travail »).
+
+Possibilité de modifier ou supprimer ces lieux.
+
+Commande vocale : « Emmène-moi à la maison ».
+
+4. Détection d’obstacles par caméra en temps réel
+Utilisation de la caméra arrière du téléphone.
+
+Détection des objets suivants (modèle YOLOv8 ou TensorFlow Lite) :
+
+voitures (stationnées ou en mouvement)
+
+motos, vélos
+
+piétons
+
+obstacles (poteaux, poubelles, travaux, etc.)
+
+Dès qu’un danger est détecté, annonce vocale immédiate :
+
+« Attention, voiture à gauche »
+
+« Obstacle devant vous à 2 mètres »
+
+L’analyse doit être fluide sur un téléphone de milieu de gamme.
+
+5. Système d’alertes vocales et sonores
+TTS clair, naturel et réglable (débit, volume).
+
+Pour les dangers immédiats (distance < 1 m) : ajout d’un bip sonore fort en plus de la voix.
+
+6. Interface accessible
+Interface visuelle très minimaliste (utilisée uniquement en secours).
+
+Boutons très larges, contraste élevé, compatibilité TalkBack.
+
+Navigation principale 100% vocale : l’utilisateur n’a pas besoin de voir l’écran.
+
+🛠️ Technologies souhaitées
+Couche	Technologie
+Frontend mobile	Flutter (ou React Native si plus simple pour vision/caméra)
+Backend	Node.js / Firebase (authentification, sync des favoris optionnelle)
+Reconnaissance vocale	speech_to_text (Flutter) ou voservice sur Android
+Synthèse vocale	flutter_tts
+GPS	geolocator + google_maps_flutter ou open_street_map
+Vision par ordinateur	YOLOv8 + TensorFlow Lite (intégration via tflite_flutter)
+Caméra	camera + image_stream pour analyse frames
+🔧 Exigences techniques importantes
+Code propre, commenté en français ou anglais (au choix mais lisible).
+
+Architecture modulaire : séparation UI, services vocaux, GPS, vision.
+
+Gestion des permissions (micro, caméra, localisation) à la première utilisation.
+
+Optimisation batterie : mise en veille de la caméra quand aucun déplacement.
+
+Fonctionnement hors ligne partiel :
+
+reconnaissance vocale possible hors ligne (ex : vosk)
+
+guidage GPS hors ligne avec cartes préchargées (option bonus)
+
+Le projet doit être un MVP fonctionnel qu’on peut lancer sur un vrai téléphone Android.
+
+🧪 Ce que je veux que vous produisiez
+La structure complète du projet (arborescence des dossiers)
+
+Les écrans principaux :
+
+Écran d’accueil (lancement vocal)
+
+Écran de guidage actif
+
+Écran de gestion des favoris
+
+Écran de détection caméra (overlay)
+
+Les services :
+
+VoiceService (écoute + reconnaissance)
+
+NavigationService (GPS + itinéraire + instructions vocales)
+
+ObstacleDetectionService (caméra + YOLO + alertes)
+
+FavoritePlacesService (stockage local)
+
+Le code commenté de chaque fichier important
+
+Un guide pas à pas pour :
+
+Installer l’environnement (Flutter / React Native)
+
+Ajouter les clés API (Maps, éventuellement)
+
+Télécharger le modèle YOLOv8 converti en TFLite
+
+Lancer l’application sur un émulateur ou un vrai téléphone
+
+✅ Critères de succès du projet
+Une personne non-voyante peut lancer l’application à la voix.
+
+Elle peut donner une destination et être guidée vocalement.
+
+Pendant le trajet, l’application détecte une voiture à gauche et l’alerte.
+
+Les lieux fréquents sont enregistrés et accessibles en une phrase.
+
+L’interface n’est jamais bloquante pour une personne qui ne voit pas l’écran.
