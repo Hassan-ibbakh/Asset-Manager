@@ -344,12 +344,12 @@ const styles = StyleSheet.create({
   centered: { alignItems: "center", justifyContent: "center", gap: 16, paddingHorizontal: 32 },
   permTitle: {
     fontSize: 22,
-    fontFamily: "Inter_700Bold",
+    fontFamily: "System",
     textAlign: "center",
   },
   permDesc: {
     fontSize: 15,
-    fontFamily: "Inter_400Regular",
+    fontFamily: "System",
     textAlign: "center",
     lineHeight: 22,
   },
@@ -361,7 +361,7 @@ const styles = StyleSheet.create({
   },
   permBtnText: {
     fontSize: 16,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
   },
   obstacleBox: {
     position: "absolute",
@@ -379,7 +379,7 @@ const styles = StyleSheet.create({
   obstacleLabelText: {
     color: "#fff",
     fontSize: 11,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
   },
   scannerLine: {
     position: "absolute",
@@ -412,7 +412,7 @@ const styles = StyleSheet.create({
   hudText: {
     color: "#fff",
     fontSize: 14,
-    fontFamily: "Inter_500Medium",
+    fontFamily: "System",
   },
   alertBadge: {
     borderRadius: 10,
@@ -422,7 +422,7 @@ const styles = StyleSheet.create({
   alertBadgeText: {
     color: "#fff",
     fontSize: 12,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
   },
   bottomControls: {
     position: "absolute",
@@ -443,7 +443,7 @@ const styles = StyleSheet.create({
   alertCardText: {
     color: "#fff",
     fontSize: 15,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
     flex: 1,
   },
   mainToggleBtn: {
@@ -456,12 +456,12 @@ const styles = StyleSheet.create({
   },
   mainToggleBtnText: {
     fontSize: 18,
-    fontFamily: "Inter_700Bold",
+    fontFamily: "System",
   },
   hintText: {
     color: "rgba(255,255,255,0.6)",
     fontSize: 13,
-    fontFamily: "Inter_400Regular",
+    fontFamily: "System",
     textAlign: "center",
   },
 });

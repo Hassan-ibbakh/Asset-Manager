@@ -48,7 +48,7 @@ function ClassicTabLayout() {
         headerStyle: { backgroundColor: colors.background },
         headerTintColor: colors.foreground,
         headerTitleStyle: {
-          fontFamily: "Inter_700Bold",
+          fontFamily: "System",
           fontSize: 17,
         },
         tabBarStyle: {
@@ -60,7 +60,7 @@ function ClassicTabLayout() {
           height: isWeb ? 84 : 70,
         },
         tabBarLabelStyle: {
-          fontFamily: "Inter_500Medium",
+          fontFamily: "System",
           fontSize: 11,
           marginBottom: Platform.OS === "android" ? 4 : 0,
         },

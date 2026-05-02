@@ -328,7 +328,7 @@ const styles = StyleSheet.create({
   list: { paddingHorizontal: 16, gap: 12 },
   listHeader: {
     fontSize: 13,
-    fontFamily: "Inter_500Medium",
+    fontFamily: "System",
     textTransform: "uppercase",
     letterSpacing: 0.8,
     marginBottom: 4,
@@ -354,11 +354,11 @@ const styles = StyleSheet.create({
   itemText: { flex: 1 },
   itemName: {
     fontSize: 17,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
   },
   itemAddress: {
     fontSize: 13,
-    fontFamily: "Inter_400Regular",
+    fontFamily: "System",
     marginTop: 2,
   },
   navBtn: {
@@ -382,7 +382,7 @@ const styles = StyleSheet.create({
   },
   itemActionText: {
     fontSize: 13,
-    fontFamily: "Inter_500Medium",
+    fontFamily: "System",
   },
   actionDivider: {
     width: 1,
@@ -395,11 +395,11 @@ const styles = StyleSheet.create({
   },
   emptyTitle: {
     fontSize: 20,
-    fontFamily: "Inter_700Bold",
+    fontFamily: "System",
   },
   emptyDesc: {
     fontSize: 15,
-    fontFamily: "Inter_400Regular",
+    fontFamily: "System",
     textAlign: "center",
     lineHeight: 22,
   },
@@ -428,7 +428,7 @@ const styles = StyleSheet.create({
   },
   modalTitle: {
     fontSize: 18,
-    fontFamily: "Inter_700Bold",
+    fontFamily: "System",
   },
   modalBody: {
     flex: 1,
@@ -438,7 +438,7 @@ const styles = StyleSheet.create({
   fieldGroup: { gap: 8 },
   fieldLabel: {
     fontSize: 13,
-    fontFamily: "Inter_500Medium",
+    fontFamily: "System",
     textTransform: "uppercase",
     letterSpacing: 0.6,
   },
@@ -448,7 +448,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
     paddingVertical: 14,
     fontSize: 16,
-    fontFamily: "Inter_400Regular",
+    fontFamily: "System",
   },
   saveBtn: {
     flexDirection: "row",
@@ -461,6 +461,6 @@ const styles = StyleSheet.create({
   },
   saveBtnText: {
     fontSize: 17,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
   },
 });

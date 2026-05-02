@@ -37,10 +37,10 @@ const styles = StyleSheet.create({
   text: {
     fontSize: 15,
     textAlign: "center",
-    fontFamily: "Inter_400Regular",
+    fontFamily: "System",
   },
   coords: {
     fontSize: 13,
-    fontFamily: "Inter_500Medium",
+    fontFamily: "System",
   },
 });

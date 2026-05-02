@@ -317,7 +317,7 @@ const styles = StyleSheet.create({
   appName: {
     fontSize: 26,
     fontWeight: "700",
-    fontFamily: "Inter_700Bold",
+    fontFamily: "System",
     flex: 1,
   },
   speakingBadge: {
@@ -329,7 +329,7 @@ const styles = StyleSheet.create({
     fontSize: 16,
     textAlign: "center",
     marginBottom: 40,
-    fontFamily: "Inter_400Regular",
+    fontFamily: "System",
   },
   centerSection: {
     flex: 1,
@@ -376,7 +376,7 @@ const styles = StyleSheet.create({
     flex: 1,
     fontSize: 17,
     paddingVertical: 10,
-    fontFamily: "Inter_400Regular",
+    fontFamily: "System",
   },
   goButton: {
     width: 44,
@@ -391,7 +391,7 @@ const styles = StyleSheet.create({
   },
   sectionLabel: {
     fontSize: 13,
-    fontFamily: "Inter_500Medium",
+    fontFamily: "System",
     textTransform: "uppercase",
     letterSpacing: 0.8,
   },
@@ -406,7 +406,7 @@ const styles = StyleSheet.create({
   },
   emptyFavText: {
     fontSize: 15,
-    fontFamily: "Inter_400Regular",
+    fontFamily: "System",
   },
   favRow: {
     flexDirection: "row",
@@ -425,7 +425,7 @@ const styles = StyleSheet.create({
   },
   favChipText: {
     fontSize: 14,
-    fontFamily: "Inter_500Medium",
+    fontFamily: "System",
     flex: 1,
   },
   actionRow: {
@@ -444,6 +444,6 @@ const styles = StyleSheet.create({
   },
   actionBtnText: {
     fontSize: 12,
-    fontFamily: "Inter_500Medium",
+    fontFamily: "System",
   },
 });

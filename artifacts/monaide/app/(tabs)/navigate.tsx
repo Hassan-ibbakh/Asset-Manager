@@ -375,7 +375,7 @@ const styles = StyleSheet.create({
   },
   permissionTitle: {
     fontSize: 18,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
     textAlign: "center",
   },
   permissionBtn: {
@@ -385,7 +385,7 @@ const styles = StyleSheet.create({
   },
   permissionBtnText: {
     fontSize: 16,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
   },
   bottomPanel: {
     paddingHorizontal: 20,
@@ -394,7 +394,7 @@ const styles = StyleSheet.create({
   },
   panelTitle: {
     fontSize: 20,
-    fontFamily: "Inter_700Bold",
+    fontFamily: "System",
     marginBottom: 4,
   },
   inputRow: {
@@ -410,7 +410,7 @@ const styles = StyleSheet.create({
     flex: 1,
     fontSize: 16,
     paddingVertical: 10,
-    fontFamily: "Inter_400Regular",
+    fontFamily: "System",
   },
   searchGoBtn: {
     width: 36,
@@ -431,7 +431,7 @@ const styles = StyleSheet.create({
   cameraShortcutText: {
     flex: 1,
     fontSize: 15,
-    fontFamily: "Inter_500Medium",
+    fontFamily: "System",
   },
   stepCard: {
     flexDirection: "row",
@@ -451,12 +451,12 @@ const styles = StyleSheet.create({
   stepTextContainer: { flex: 1, gap: 4 },
   stepInstruction: {
     fontSize: 17,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
     lineHeight: 24,
   },
   stepDistance: {
     fontSize: 22,
-    fontFamily: "Inter_700Bold",
+    fontFamily: "System",
   },
   progressRow: {
     flexDirection: "row",
@@ -484,7 +484,7 @@ const styles = StyleSheet.create({
   },
   stopBtnText: {
     fontSize: 16,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
   },
   nextBtn: {
     flex: 2,
@@ -497,6 +497,6 @@ const styles = StyleSheet.create({
   },
   nextBtnText: {
     fontSize: 16,
-    fontFamily: "Inter_600SemiBold",
+    fontFamily: "System",
   },
 });
